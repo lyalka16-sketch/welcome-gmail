@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Рады приветствовать в команде!</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink: #182542;
+  --muted: #475675;
+  --accent: #4b45aa;
+  --line: #dde4f1;
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: #eff3fa;
+  color: var(--ink);
+  font: 1rem/1.65 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+main { width: min(100% - 2rem, 66rem); margin: clamp(1rem, 5vw, 4rem) auto }
+.hero {
+  background: radial-gradient(ellipse at top right, #423877, transparent 68%), #121e38;
+  color: #ecf0ff;
+  border-radius: 1.75rem;
+  padding: clamp(1.4rem, 6vw, 4.3rem);
+}
+.company { color: #bfc9fa; font-weight: 650; margin: 0 0 1rem }
+h1 {
+  max-width: 14ch;
+  color: #fff;
+  font-size: clamp(2.1rem, 6.8vw, 4.7rem);
+  letter-spacing: -.045em;
+  line-height: 1.02;
+  margin: 0 0 1.6rem;
+}
+@supports (background-clip: text) {
+  h1 {
+    background-image: linear-gradient(110deg, #fff 10%, #cad5ff 52%, rgb(213 172 255 / 86%));
+    background-clip: text;
+    color: transparent;
+  }
+}
+.hero p { max-width: 64ch }
+.hero p:last-child { margin-bottom: 0 }
+section { margin-top: 2rem }
+h2 { font-size: clamp(1.35rem, 3.5vw, 1.85rem); line-height: 1.2; margin: 0 0 1rem }
+h3 { font-size: 1rem; margin: 0 0 .35rem }
+.grid, .tags { display: grid; gap: .85rem; padding: 0; list-style: none }
+.grid { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+  padding: 1.15rem;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 .6rem 1.4rem #25356a16;
+    border-color: #aaa5e0;
+  }
+}
+.card p, .case p { margin: 0; color: var(--muted) }
+.card strong { color: var(--accent) }
+.cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem }
+.case {
+  background: #eceafd;
+  border-inline-start: .25rem solid #7162c5;
+  border-radius: .75rem;
+  padding: 1rem 1.15rem;
+}
+.tags { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)) }
+.tags li {
+  color: #403889;
+  background: #e8e9fb;
+  border-radius: 1.25rem;
+  padding: .55rem 1rem;
+  font-weight: 650;
+}
+a { color: inherit; text-underline-offset: .2em }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px }
+footer { margin-top: 2rem; padding-top: 1.1rem; border-top: 1px solid #c9d4e8 }
+address { font-style: normal; color: var(--muted) }
+@media (max-width: 48rem) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
+@media (max-width: 32rem) {
+  .grid, .cases { grid-template-columns: minmax(0, 1fr) }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <p class="company">[Название компании]</p>
+    <h1>Рады приветствовать в команде!</h1>
+    <p><strong>Здравствуйте, [Имя]!</strong></p>
+    <p>Мы очень рады, что Вы присоединились к [Название компании]. Уверены, Ваш опыт и навыки станут ценным вкладом в наши проекты.</p>
+  </header>
+
+  <section aria-labelledby="first-day">
+    <h2 id="first-day">Ключевые моменты для первого дня</h2>
+    <ul class="grid">
+      <li class="card">
+        <h3>Выход на работу</h3>
+        <p><strong>[дата, время]</strong></p>
+      </li>
+      <li class="card">
+        <h3>Офис / локация</h3>
+        <p>[адрес]</p>
+      </li>
+      <li class="card">
+        <h3>Руководитель</h3>
+        <p>[Ф. И. О., должность]<br>[email, телефон]</p>
+      </li>
+      <li class="card">
+        <h3>Что взять с собой</h3>
+        <p>[документы, пропуск и т. п.]</p>
+      </li>
+      <li class="card">
+        <h3>Корпоративная база знаний / портал</h3>
+        <p>[ссылка]</p>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="situations">
+    <h2 id="situations">Если понадобится помощь</h2>
+    <div class="cases">
+      <article class="case">
+        <h3>Возник вопрос по пропуску?</h3>
+        <p>Напишите мне в [мессенджер]. Подскажу, как пройти в офис.</p>
+      </article>
+      <article class="case">
+        <h3>Не открывается корпоративный портал?</h3>
+        <p>Сообщите мне, если возникнут трудности с доступом.</p>
+      </article>
+    </div>
+    <p>Если что-то непонятно или потребуется помощь, я всегда на связи.</p>
+    <ul class="tags" aria-label="Контакты HR">
+      <li>[Ф. И. О.]</li>
+      <li>[email]</li>
+      <li>[телефон]</li>
+      <li>[мессенджер]</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Пусть первый день пройдёт спокойно, а дальше всё быстро встанет на свои места.</p>
+    <address>С уважением,<br><strong>[Ф. И. О.]</strong><br>HR-менеджер<br>[Название компании]</address>
+  </footer>
+</main>
+</body>
+</html>
